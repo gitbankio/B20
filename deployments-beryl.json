@@ -1,0 +1,45 @@
+{
+  "beryl-sepolia": {
+    "chainId": 84532,
+    "deployedAt": "2026-06-19T07:00:43.202Z",
+    "version": "2.0.0",
+    "standard": "b20-compatible",
+    "GitStockFactoryB20": "0x793812189573D2896570B4ef1D92B795961ccE5d",
+    "deployer": "0x1e660A9A1f1F08AFEF9c03c96D66260122464CF2",
+    "minter": "0x750E6E4C5DF3483a6235D3DDAB4087266D6EF510",
+    "stocks": {
+      "NVDA": {
+        "address": "0xeDe57aC3b9B415E008ac7A68b5540C3fCCaA6D8d",
+        "txHash": "0x4c18712a2de03e45b9ece0a81ee57ce5bd80f71053c959b3f600274ce825cbb6"
+      },
+      "TSLA": {
+        "address": "0x7F5Bb33D1fb7413d75C590933E664EFD000c3DC2",
+        "txHash": "0xb81df317f174d7e6e1a79490cb5f2a6ff06b59f0a431230a6fc46121f4c3d93c"
+      },
+      "AAPL": {
+        "address": "0x48425F51a5d156a59c0e0EBda5682d45F88E40C7",
+        "txHash": "0x55650cd526a87dc67db78b9e863a762cc8de47a5b7f822e5bd96b311424403d0"
+      },
+      "MSFT": {
+        "address": "0x40CBE3368799A2a97C61C0442531094C6bE5f786",
+        "txHash": "0xb33f4ff7728ba2a62e9bc9088c69fcdddd8d0d28c63c6b11fbbcf7fd649d6d74"
+      },
+      "COIN": {
+        "address": "0xc030A2295ba4870227ad01D5690dB456f1511154",
+        "txHash": "0xfc35bf52145fd1c13eb7d74c7e33e457d084a8b4bc67aa9a794d8e82a6ec33a4"
+      },
+      "SPCX": {
+        "address": "0xACe5FCBc4D74F54bD4848CBdEbd6B1c27DA42e4b",
+        "txHash": "0x0bb72837a990afa18a8a404b050c733c1dfaaab32e62add263baf6a199dd0381"
+      },
+      "META": {
+        "address": "0x045F486365328cfF4c3C91D39894Da3855F8B3c8",
+        "txHash": "0xe9f9f6d673aeb499c4cf691f3996cee388afe630a4a9dcdf781abfb66a720753"
+      },
+      "GOOGL": {
+        "address": "0x0F40fBb8d882fB6203a073640d288387F98dE78C",
+        "txHash": "0x213fde830d1a020694b19831942a3eed961580f1878a94ac35f5dee6236ebb06"
+      }
+    }
+  }
+}
